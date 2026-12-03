@@ -3,10 +3,11 @@ name: General CI
 on:
   push:
     paths-ignore:
-      - "**.md"
-  pull_request:
-    paths-ignore:
-      - "**.md"
+    - "**.md"
+    branches-ignore:
+    - master
+    tags:
+    - "**"
 
 jobs:
   ubuntu-tcc:
